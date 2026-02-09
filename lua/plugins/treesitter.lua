@@ -1,6 +1,5 @@
 return {
     "nvim-treesitter/nvim-treesitter",
-    branch = "main",
     lazy = false,
     build = ":TSUpdate",
     -- opts = {
@@ -10,6 +9,7 @@ return {
         local ts = require("nvim-treesitter")
         local group = vim.api.nvim_create_augroup("custom-treesitter", { clear = true })
         local ensure_install = {
+            "bash",
             "javascript",
             "java",
             "python",
@@ -32,7 +32,8 @@ return {
                     return
                 end
                 pcall(vim.treesitter.start)
-                vim.wo.foldexpr = "v:lua.vim.treesitter.foldexpr()"
+                vim.wo[0][0].foldexpr = "v:lua.vim.treesitter.foldexpr()"
+                vim.wo[0][0].foldmethod = "expr"
                 vim.bo.indentexpr = "v:lua.require'nvim-treesitter'.indentexpr()"
             end,
         })

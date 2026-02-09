@@ -109,7 +109,6 @@ return {
         ---@field other table<string, vim.lsp.Config>
         local servers = {
             mason = {
-                asm_lsp = {},
                 bashls = {
                     filetypes = { "bash", "sh", "zsh" },
                 },
@@ -121,8 +120,12 @@ return {
                 lua_ls = {},
                 r_language_server = {},
                 stylua = {},
-                taplo = {},
-                tinymist = {},
+                tinymist = {
+                    settings = {
+                        formatterIndentSize = 4,
+                    }
+                },
+                tombi = {},
             },
             other = {
                 ccls = {},
@@ -130,6 +133,7 @@ return {
         }
 
         local ensure_installed = vim.tbl_keys(servers.mason or {})
+        -- Add non-LSP Mason packages (in particular, Mason packages that don't have a config in nvim-lspconfig)
         vim.list_extend(ensure_installed, {
             "shellcheck",
             "shfmt",
