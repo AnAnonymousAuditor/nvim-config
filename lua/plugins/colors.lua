@@ -1,3 +1,5 @@
+---@module "lazy"
+---@type LazySpec[]
 return {
     {
         "xiyaowong/transparent.nvim",

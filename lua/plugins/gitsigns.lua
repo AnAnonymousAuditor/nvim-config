@@ -1,5 +1,9 @@
+---@module "lazy"
+---@type LazySpec
 return {
     "lewis6991/gitsigns.nvim",
+    ---@module "gitsigns"
+    ---@type Gitsigns.config
     opts = {
         signs = {
             add = { text = "+" },

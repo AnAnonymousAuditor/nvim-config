@@ -1,3 +1,5 @@
+---@module "lazy"
+---@type LazySpec
 return {
     "saghen/blink.cmp",
     -- version = "1.*",
@@ -6,6 +8,8 @@ return {
         "folke/lazydev.nvim",
         "onsails/lspkind.nvim",
     },
+    ---@module "blink-cmp"
+    ---@type blink.cmp.Config
     opts = {
         keymap = { preset = "super-tab" },
         appearance = {

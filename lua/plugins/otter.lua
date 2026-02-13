@@ -1,3 +1,5 @@
+---@module "lazy"
+---@type LazySpec
 return {
     "jmbuhr/otter.nvim",
     dependencies = { "nvim-treesitter/nvim-treesitter" },

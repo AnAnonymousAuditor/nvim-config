@@ -1,7 +1,11 @@
+---@module "lazy"
+---@type LazySpec
 return {
     "stevearc/oil.nvim",
     dependencies = { "nvim-tree/nvim-web-devicons" },
     lazy = false,
+    ---@module "oil"
+    ---@type oil.setupOpts
     opts = {
         view_options = {
             show_hidden = true,

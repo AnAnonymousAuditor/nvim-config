@@ -1,7 +1,14 @@
+---@module "lazy"
+---@type LazySpec
 return {
     "neovim/nvim-lspconfig",
     dependencies = {
-        { "mason-org/mason.nvim", opts = {} },
+        {
+            "mason-org/mason.nvim",
+            ---@module "mason.settings"
+            ---@type MasonSettings
+            opts = {},
+        },
         "mason-org/mason-lspconfig.nvim",
         "WhoIsSethDaniel/mason-tool-installer.nvim",
         "j-hui/fidget.nvim",
