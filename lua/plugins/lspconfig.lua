@@ -1,9 +1,9 @@
 return {
-    "mason-org/mason-lspconfig.nvim",
+    "neovim/nvim-lspconfig",
     dependencies = {
         { "mason-org/mason.nvim", opts = {} },
+        "mason-org/mason-lspconfig.nvim",
         "WhoIsSethDaniel/mason-tool-installer.nvim",
-        "neovim/nvim-lspconfig",
         "j-hui/fidget.nvim",
         "saghen/blink.cmp",
     },
@@ -117,13 +117,25 @@ return {
                 hyprls = {},
                 jdtls = {},
                 jsonls = {},
-                lua_ls = {},
+                lua_ls = {
+                    -- HACK: Until this gets solved: https://github.com/folke/lazydev.nvim/issues/136
+                    settings = {
+                        Lua = {
+                            workspace = {
+                                checkThirdPary = false,
+                                library = {
+                                    vim.env.VIMRUNTIME,
+                                },
+                            },
+                        },
+                    },
+                },
                 r_language_server = {},
                 stylua = {},
                 tinymist = {
                     settings = {
                         formatterIndentSize = 4,
-                    }
+                    },
                 },
                 tombi = {},
             },

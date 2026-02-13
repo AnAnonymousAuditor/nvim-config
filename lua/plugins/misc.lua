@@ -1,4 +1,7 @@
 return {
-    "nvim-lua/plenary.nvim",
+    {
+        "nvim-lua/plenary.nvim",
+        version = false,
+    },
     "eandrju/cellular-automaton.nvim",
 }

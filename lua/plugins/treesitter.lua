@@ -1,5 +1,6 @@
 return {
     "nvim-treesitter/nvim-treesitter",
+    version = false,
     lazy = false,
     build = ":TSUpdate",
     -- opts = {
@@ -18,6 +19,9 @@ return {
             "vim",
             "vimdoc",
             "query",
+            "html",
+            "latex",
+            "yaml",
         }
         ts.install(ensure_install)
 
