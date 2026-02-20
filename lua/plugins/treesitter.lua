@@ -12,17 +12,22 @@ return {
         local ts = require("nvim-treesitter")
         local group = vim.api.nvim_create_augroup("custom-treesitter", { clear = true })
         local ensure_install = {
-            "bash",
-            "javascript",
-            "java",
-            "python",
             "c",
             "lua",
+            "markdown",
+            "markdown_inline",
+            "query",
             "vim",
             "vimdoc",
-            "query",
+            "bash",
             "html",
+            "ini",
+            "javascript",
+            "java",
+            "json",
             "latex",
+            "python",
+            "toml",
             "yaml",
         }
         ts.install(ensure_install)
