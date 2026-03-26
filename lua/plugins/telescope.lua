@@ -2,6 +2,7 @@
 ---@type LazySpec
 return {
     "nvim-telescope/telescope.nvim",
+    version = "*",
     dependencies = {
         "nvim-lua/plenary.nvim",
         "nvim-telescope/telescope-ui-select.nvim",
@@ -14,7 +15,7 @@ return {
         },
         {
             "nvim-telescope/telescope-live-grep-args.nvim",
-            -- version = "^1.1.0",
+            version = "^1.1.0",
         },
     },
     config = function()

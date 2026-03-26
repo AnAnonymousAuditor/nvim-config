@@ -2,7 +2,6 @@
 ---@type LazySpec
 return {
     "nvim-treesitter/nvim-treesitter",
-    version = false,
     lazy = false,
     build = ":TSUpdate",
     -- opts = {

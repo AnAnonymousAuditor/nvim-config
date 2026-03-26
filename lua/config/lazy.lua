@@ -26,9 +26,9 @@ require("config.remap")
 
 require("lazy").setup({
     spec = "plugins",
-    defaults = {
+    --[[ defaults = {
         version = "*",
-    },
+    }, ]]
     install = {
         colorscheme = { "fluoromachine" },
     },

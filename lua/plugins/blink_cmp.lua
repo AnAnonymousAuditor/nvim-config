@@ -2,11 +2,12 @@
 ---@type LazySpec
 return {
     "saghen/blink.cmp",
-    -- version = "1.*",
+    version = "1.*",
     dependencies = {
         "L3MON4D3/LuaSnip",
         "folke/lazydev.nvim",
         "onsails/lspkind.nvim",
+        "nvim-tree/nvim-web-devicons",
     },
     ---@module "blink-cmp"
     ---@type blink.cmp.Config
