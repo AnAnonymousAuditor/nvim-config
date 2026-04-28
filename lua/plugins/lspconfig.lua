@@ -124,19 +124,7 @@ return {
                 hyprls = {},
                 jdtls = {},
                 jsonls = {},
-                lua_ls = {
-                    -- HACK: Until this gets solved: https://github.com/folke/lazydev.nvim/issues/136
-                    settings = {
-                        Lua = {
-                            workspace = {
-                                checkThirdPary = false,
-                                library = {
-                                    vim.env.VIMRUNTIME,
-                                },
-                            },
-                        },
-                    },
-                },
+                lua_ls = {},
                 r_language_server = {},
                 stylua = {},
                 tinymist = {
