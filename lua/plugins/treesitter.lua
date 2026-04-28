@@ -10,7 +10,7 @@ return {
     config = function()
         local ts = require("nvim-treesitter")
         local group = vim.api.nvim_create_augroup("custom-treesitter", { clear = true })
-        local ensure_install = {
+        local parsers = {
             "c",
             "lua",
             "markdown",
@@ -19,6 +19,8 @@ return {
             "vim",
             "vimdoc",
             "bash",
+            "css",
+            "comment",
             "html",
             "ini",
             "javascript",
@@ -26,15 +28,29 @@ return {
             "json",
             "latex",
             "python",
+            "regex",
             "toml",
             "yaml",
         }
-        ts.install(ensure_install)
+        ts.install(parsers)
 
+        -- NOTE: snippet taken from https://mhpark.me/posts/update-treesitter-main/
+        local patterns = {}
+        for _, parser in ipairs(parsers) do
+            local parser_patterns = vim.treesitter.language.get_filetypes(parser)
+            for _, pp in ipairs(parser_patterns) do
+                table.insert(patterns, pp)
+            end
+        end
+
+        vim.wo[0][0].foldexpr = "v:lua.vim.treesitter.foldexpr()"
+        vim.wo[0][0].foldmethod = "expr"
+        vim.bo.indentexpr = "v:lua.require'nvim-treesitter'.indentexpr()"
         -- Snippet yoinked from https://github.com/tjdevries/config.nvim/blob/7cad8009177b4c10083b21cfa14f8eebe308745e/lua/custom/treesitter.lua
         -- local syntax_on = {}
         vim.api.nvim_create_autocmd("FileType", {
             group = group,
+            pattern = patterns,
             callback = function(args)
                 local bufnr = args.buf
                 local ok, parser = pcall(vim.treesitter.get_parser, bufnr)
@@ -42,9 +58,6 @@ return {
                     return
                 end
                 pcall(vim.treesitter.start)
-                vim.wo.foldexpr = "v:lua.vim.treesitter.foldexpr()"
-                vim.wo.foldmethod = "expr"
-                vim.bo.indentexpr = "v:lua.require'nvim-treesitter'.indentexpr()"
             end,
         })
     end,
