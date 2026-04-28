@@ -1,9 +1,15 @@
 ---@module "lazy"
 ---@type LazySpec
 return {
-    "norcalli/nvim-colorizer.lua",
+    "catgoose/nvim-colorizer.lua",
+    event = "BufReadPre",
+    ---@module "colorizer"
+    ---@type colorizer.SetupOptions
     opts = {
-        "*",
-        css = { css = true, RRGGBBAA = true },
+        options = {
+            parsers = {
+                css = true,
+            },
+        },
     },
 }
