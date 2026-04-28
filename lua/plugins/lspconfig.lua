@@ -125,6 +125,16 @@ return {
                 jdtls = {},
                 jsonls = {},
                 lua_ls = {},
+                mpls = {
+                    cmd = {
+                        "mpls",
+                        "--no-auto",
+                        "--theme",
+                        "tokyonight",
+                        "--enable-emoji",
+                        "--enable-footnotes",
+                    }
+                },
                 r_language_server = {},
                 stylua = {},
                 tinymist = {
