@@ -38,6 +38,8 @@ vim.o.updatetime = 250
 
 vim.o.winborder = "rounded"
 
+vim.o.foldlevelstart = 99
+
 vim.o.confirm = true
 
 -- Set WSL Clipboard if in WSL
