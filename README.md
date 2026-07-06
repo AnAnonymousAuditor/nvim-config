@@ -43,6 +43,7 @@
 - [fidget.nvim](https://github.com/j-hui/fidget.nvim)
 - [lazydev.nvim](https://github.com/folke/lazydev.nvim)
 - [LuaSnip](https://github.com/L3MON4D3/LuaSnip)
+    - [friendly-snippets](https://github.com/rafamadriz/friendly-snippets)
 - [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig)
 - [mason.nvim](https://github.com/mason-org/mason.nvim)
 - [mason-lspconfig.nvim](https://github.com/mason-org/mason-lspconfig.nvim)
