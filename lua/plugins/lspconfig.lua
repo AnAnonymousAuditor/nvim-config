@@ -137,12 +137,17 @@ return {
                 },
                 r_language_server = {},
                 stylua = {},
+                taplo = {
+                    root_dir = function (bufnr, on_dir)
+                        local fname = vim.api.nvim_buf_get_name(bufnr)
+                        on_dir(require('lspconfig.util').root_pattern('*.toml', '.git')(fname))
+                    end
+                },
                 tinymist = {
                     settings = {
                         formatterIndentSize = 4,
                     },
                 },
-                tombi = {},
             },
             other = {
                 ccls = {},

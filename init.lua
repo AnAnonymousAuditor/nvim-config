@@ -2,9 +2,9 @@ require("config.lazy")
 
 vim.cmd.colorscheme("fluoromachine")
 
-vim.filetype.add({
-    pattern = { [".*/hypr/.*%.conf"] = "hyprlang" },
-})
+-- vim.filetype.add({
+--     pattern = { [".*/hypr/.*%.conf"] = "hyprlang" },
+-- })
 
 local augroup = vim.api.nvim_create_augroup
 local manuelGroup = augroup("ManuelBotas", {})
