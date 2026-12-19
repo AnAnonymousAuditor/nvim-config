@@ -26,6 +26,9 @@ return {
             -- HTML + queries
             "html",
             "html_tags",
+            -- XML + DTD
+            "xml",
+            "dtd",
             -- Other parsers
             "asm",
             "bash",
