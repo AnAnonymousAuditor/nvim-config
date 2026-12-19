@@ -29,6 +29,7 @@ return {
             markdown = { "injected" },
             -- python = { "isort", "black" },
             -- javascript = { { "prettierd", "prettier" } },
+            xml = { "xmlformatter" },
         },
         -- Set up format-on-save
         -- format_on_save = { timeout_ms = 500, lsp_fallback = true },
@@ -36,6 +37,9 @@ return {
             -- shfmt = {
             --     prepend_args = { "-i", "4" },
             -- },
+            xmlformatter = {
+                prepend_args = { "--indent", "4", },
+            },
             stylua = {
                 prepend_args = { "--indent-type", "Spaces" },
             },
