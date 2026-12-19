@@ -38,7 +38,7 @@ return {
             --     prepend_args = { "-i", "4" },
             -- },
             xmlformatter = {
-                prepend_args = { "--indent", "4", },
+                prepend_args = { "--indent", "4" },
             },
             stylua = {
                 prepend_args = { "--indent-type", "Spaces" },
