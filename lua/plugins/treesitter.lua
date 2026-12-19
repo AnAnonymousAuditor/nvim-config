@@ -49,6 +49,7 @@ return {
             "r",
             "regex",
             "ron",
+            "sql",
             "toml",
             "typst",
             "yaml",
