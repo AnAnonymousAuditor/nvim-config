@@ -79,6 +79,13 @@ return {
                         vim.lsp.inlay_hint.enable(not vim.lsp.inlay_hint.is_enabled({ bufnr = event.buf }))
                     end, "Toggle Inlay Hints")
                 end
+
+                -- stylua: ignore
+                if client and client_supports_method(client, vim.lsp.protocol.Methods.textDocument_codeLens, event.buf) then
+                    lspmap("<leader>cl", function ()
+                        vim.lsp.codelens.enable(not vim.lsp.codelens.is_enabled({ bufnr = event.buf }))
+                    end, "Toggle Code Lens")
+                end
             end,
         })
 
