@@ -3,6 +3,8 @@ vim.g.maplocalleader = "-"
 
 -- vim.opt.guicursor = ""
 
+vim.o.fileencodings = "ucs-bom,utf-8,default,sjis,latin1"
+
 vim.o.number = true
 vim.o.relativenumber = true
 
